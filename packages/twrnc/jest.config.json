@@ -1,0 +1,12 @@
+{
+  "preset": "react-native",
+  "transform": {
+    "^.+\\.tsx?$": "ts-jest"
+  },
+  "testRegex": "__tests__/.*spec\\.tsx?$",
+  "setupFilesAfterEnv": ["<rootDir>/jest.setup.ts"],
+  "moduleNameMapper": {
+    "^twrnc-native$": "<rootDir>/../twrnc-native/src/index.ts",
+    "^twrnc-metro$": "<rootDir>/../twrnc-metro/src/build-registry.ts"
+  }
+}

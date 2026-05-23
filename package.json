@@ -1,0 +1,40 @@
+{
+  "name": "twrnc-monorepo",
+  "private": true,
+  "version": "5.0.0",
+  "workspaces": [
+    "packages/*",
+    "example"
+  ],
+  "scripts": {
+    "test": "npm run test -w twrnc",
+    "test:watch": "npm run test:watch -w twrnc",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "ts:check": "npm run ts:check -w twrnc && npm run ts:check -w twrnc-metro && npm run ts:check -w twrnc-babel && npm run ts:check -w twrnc-native",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "compile": "npm run compile -w twrnc-native && npm run compile -w twrnc && npm run compile -w twrnc-metro && npm run compile -w twrnc-babel",
+    "npub:precheck": "npm run lint && npm run format:check && npm run ts:check && npm run test"
+  },
+  "devDependencies": {
+    "@babel/preset-typescript": "^7.23.3",
+    "@types/jest": "^29.5.11",
+    "@types/react": "^18.2.55",
+    "@types/react-test-renderer": "^18.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-no-only-tests": "^3.1.0",
+    "jest": "^29.7.0",
+    "metro-react-native-babel-preset": "^0.66.2",
+    "prettier": "^3.1.1",
+    "react": "^18.2.0",
+    "react-native": "^0.78.0",
+    "react-test-renderer": "^18.2.0",
+    "ts-jest": "^29.1.1",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+jest.config.json
+src/
+*.swp
+*.md
+tsconfig.json
+tsconfig.cjs.json
+babel.config.js
+.prettierignore
+.prettierrc.json
+.github
+.vscode
+.eslintrc.js
+__tests__
+*.vim

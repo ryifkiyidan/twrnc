@@ -1,0 +1,20 @@
+{
+  "name": "twrnc-native",
+  "version": "5.0.0",
+  "description": "Nitro C++ style engine for twrnc",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index",
+  "scripts": {
+    "ts:check": "tsc --noEmit",
+    "compile": "tsc"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": ">=0.78.0",
+    "react-native-nitro-modules": ">=0.25.0"
+  },
+  "devDependencies": {
+    "react-native-nitro-modules": "^0.29.0"
+  }
+}

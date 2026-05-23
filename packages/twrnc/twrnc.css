@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* RN-specific safe area tokens resolved at runtime from native insets */
+@theme {
+  --twrnc-safe-top: 0px;
+  --twrnc-safe-bottom: 0px;
+  --twrnc-safe-left: 0px;
+  --twrnc-safe-right: 0px;
+}
+
+@utility pt-safe {
+  padding-top: var(--twrnc-safe-top);
+}
+
+@utility pb-safe {
+  padding-bottom: var(--twrnc-safe-bottom);
+}
+
+@utility pl-safe {
+  padding-left: var(--twrnc-safe-left);
+}
+
+@utility pr-safe {
+  padding-right: var(--twrnc-safe-right);
+}
+
+@utility mt-safe {
+  margin-top: var(--twrnc-safe-top);
+}
+
+@utility mb-safe {
+  margin-bottom: var(--twrnc-safe-bottom);
+}
+
+@utility p-safe {
+  padding-top: var(--twrnc-safe-top);
+  padding-bottom: var(--twrnc-safe-bottom);
+  padding-left: var(--twrnc-safe-left);
+  padding-right: var(--twrnc-safe-right);
+}
+
+@utility inset-safe {
+  top: var(--twrnc-safe-top);
+  bottom: var(--twrnc-safe-bottom);
+  left: var(--twrnc-safe-left);
+  right: var(--twrnc-safe-right);
+}
+
+/* Reanimated 4 CSS transition props (applied when theme changes) */
+@utility transition-colors {
+  transition-property: backgroundColor, color, borderColor;
+}
+
+@utility duration-300 {
+  transition-duration: 300ms;
+}

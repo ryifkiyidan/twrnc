@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "types": ["node"],
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "declaration": true,
+    "moduleResolution": "node",
+    "target": "ES2019",
+    "module": "commonjs",
+    "lib": ["ES2019"]
+  },
+  "include": ["src/**/*"]
+}

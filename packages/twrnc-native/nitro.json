@@ -1,0 +1,15 @@
+{
+  "cxxNamespace": ["twrnc"],
+  "ios": {
+    "iosModuleName": "Twrnc"
+  },
+  "android": {
+    "androidNamespace": ["twrnc"],
+    "androidCxxLibName": "twrnc"
+  },
+  "autolinking": {
+    "TwrncEngine": {
+      "cpp": "HybridTwrncEngine"
+    }
+  }
+}

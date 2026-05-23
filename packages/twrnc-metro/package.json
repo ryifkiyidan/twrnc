@@ -1,0 +1,32 @@
+{
+  "name": "twrnc-metro",
+  "version": "5.0.0",
+  "description": "Metro plugin for Tailwind CSS 4 + twrnc registry generation",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./metro": {
+      "types": "./dist/metro.d.ts",
+      "default": "./dist/metro.js"
+    }
+  },
+  "scripts": {
+    "ts:check": "tsc --noEmit",
+    "compile": "tsc"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "metro": ">=0.80.0",
+    "metro-config": ">=0.80.0",
+    "tailwindcss": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tailwindcss": "^4.0.0",
+    "twrnc": "5.0.0"
+  }
+}
